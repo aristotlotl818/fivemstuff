@@ -7,16 +7,24 @@ version '1.0.0'
 
 lua54 'yes'
 
-dependency 'qb-core'
+dependencies {
+    'ox_lib',
+    'ox_target',
+    'qb-core'
+}
 
+shared_scripts {
+    '@ox_lib/init.lua'
+}
 client_scripts {
-    'client/*.lua',
+    'client/clientHunting.lua',
+    'client/clientButcher.lua'
 }
 
 server_scripts {
-    'server/*.lua'
+    'server/serverHunting.lua'
 }
-
+--why no load right
 -- Optional: NUI (HTML/CSS/JS) setup
 --ui_page 'html/index.html'
 
